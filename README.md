@@ -2,7 +2,7 @@
 
 Code and design experiments behind *Non Flowers* (2021), a limited-edition book designed by Sam Rees for Thomas Pausz, with contributions from Erik Sjödin, Dr Shannon Olsson, Ségolène Guinard and Vikram Pradhan. It was risograph printed in Iceland and shown in [*Interspecies Futures*](https://interspecieslibrary.com/Non-Flowers-1), curated by Oscar Salguero at the Center for Book Arts, New York.
 
-Non Flowers are "pseudo pollen carrier[s] designed according to the perception of pollinators" ([Interspecies Library](https://interspecieslibrary.com/Non-Flowers-1)). Its pages were generated with Processing, p5.js and [basil.js](https://github.com/samtreesandbushes/basiljs): images rebuilt from insect glyphs, text that wanders along paths, and type broken up word by word.
+Non Flowers are "pseudo pollen carrier[s] designed according to the perception of pollinators" ([Interspecies Library](https://interspecieslibrary.com/Non-Flowers-1)). Its pages were generated with Processing, p5.js and [basil.js](https://github.com/samtreesandbushes/generative-graphic-design): images rebuilt from insect glyphs, text that wanders along paths, and type broken up word by word.
 
 <img src="docs/symbol-image-generator.gif" width="100%">
 
@@ -28,7 +28,7 @@ Chapter titles and body text were drawn by hand with the mouse, the letters foll
 
 <img src="docs/book-text-spread.jpg" width="80%">
 
-Type experiments with basil.js scripts that shift the baseline, skew, resize and re-space words and letters at random. The scripts are in the [basiljs](https://github.com/samtreesandbushes/basiljs) repository.
+Type experiments with basil.js scripts that shift the baseline, skew, resize and re-space words and letters at random. The scripts are in the [Generative Graphic Design](https://github.com/samtreesandbushes/generative-graphic-design) repository.
 
 ## Licence and credits
 
