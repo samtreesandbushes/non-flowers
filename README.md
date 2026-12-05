@@ -1,6 +1,6 @@
 # Non Flowers
 
-Code and design experiments behind *Non Flowers* (2021), a limited-edition book designed by Thomas Pausz and Sam Rees, with contributions from Erik Sjödin, Dr Shannon Olsson, Ségolène Guinard and Vikram Pradhan. It was risograph printed in Iceland and shown in [*Interspecies Futures*](https://interspecieslibrary.com/Non-Flowers-1), curated by Oscar Salguero at the Center for Book Arts, New York.
+Code and design experiments behind *Non Flowers* (2021), a limited-edition book by Thomas Pausz, designed by Sam Rees, with contributions from Erik Sjödin, Dr Shannon Olsson, Ségolène Guinard and Vikram Pradhan. It was risograph printed in Iceland and shown in [*Interspecies Futures*](https://interspecieslibrary.com/Non-Flowers-1), curated by Oscar Salguero at the Center for Book Arts, New York.
 
 The book asks what a flower looks like to a pollinator, and what the least a flower needs to be is. Its pages were generated with Processing, p5.js and [basil.js](https://github.com/samtreesandbushes/basiljs): images rebuilt from symbols, text that wanders along paths, and type broken up word by word.
 
@@ -33,5 +33,5 @@ Body text was set in InDesign with basil.js scripts that shift the baseline, ske
 ## Licence and credits
 
 - The sketch in `text_along_path/` is based on P_2_3_3_01 from *Generative Design* (Bohnacker, Gross, Laub and Lazzeroni), [Apache License 2.0](https://github.com/generative-design/Code-Package-Processing). Sam Rees's changes are [MIT](LICENSE).
-- *Non Flowers* is by Thomas Pausz and Sam Rees. The images in `docs/` document the book and its making; please ask before reusing them. The book's texts belong to their authors.
+- *Non Flowers*: content by Thomas Pausz, design by Sam Rees. The images in `docs/` document the book and its making; please ask before reusing them. The book's texts belong to their authors.
 - Photo of the yellow cover from [more.re-search.se](https://more.re-search.se/2021/04/non-flowers/); photo of the text spread cropped from Sean Davidson's photo for the [Interspecies Library](https://interspecieslibrary.com/Non-Flowers-1).
