@@ -2,7 +2,7 @@
 
 Code and design experiments behind *Non Flowers* (2021), a limited-edition book designed by Sam Rees for Thomas Pausz, with contributions from Erik Sjödin, Dr Shannon Olsson, Ségolène Guinard and Vikram Pradhan. It was risograph printed in Iceland and shown in [*Interspecies Futures*](https://interspecieslibrary.com/Non-Flowers-1), curated by Oscar Salguero at the Center for Book Arts, New York.
 
-Non Flowers are "pseudo pollen carrier[s] designed according to the perception of pollinators" ([Interspecies Library](https://interspecieslibrary.com/Non-Flowers-1)). The book's layouts were made with code: images rebuilt from insect glyphs, text that wanders along paths, and type broken up word by word.
+Non Flowers are "pseudo pollen carrier[s] designed according to the perception of pollinators" ([Interspecies Library](https://interspecieslibrary.com/Non-Flowers-1)). Its pages were generated with Processing, p5.js and [basil.js](https://github.com/samtreesandbushes/basiljs): images rebuilt from insect glyphs, text that wanders along paths, and type broken up word by word.
 
 <img src="docs/symbol-image-generator.gif" width="100%">
 
@@ -13,7 +13,7 @@ Non Flowers are "pseudo pollen carrier[s] designed according to the perception o
 <img src="docs/symbols-wing.jpg" width="48%"> <img src="docs/symbols-hand.jpg" width="48%">
 <img src="docs/symbols-flower.jpg" width="48%"> <img src="docs/book-yellow-cover.jpg" width="48%">
 
-Photos turned into fields of insect glyphs.
+Photos turned into fields of insect glyphs, using a sketch built on Generative Gestaltung's pixel-mapping examples. The yellow cover is a plastic sleeve over the top of the printed page.
 
 ## Text along paths
 
