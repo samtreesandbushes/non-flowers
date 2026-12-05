@@ -2,18 +2,18 @@
 
 Code and design experiments behind *Non Flowers* (2021), a limited-edition book designed by Sam Rees for Thomas Pausz, with contributions from Erik Sjödin, Dr Shannon Olsson, Ségolène Guinard and Vikram Pradhan. It was risograph printed in Iceland and shown in [*Interspecies Futures*](https://interspecieslibrary.com/Non-Flowers-1), curated by Oscar Salguero at the Center for Book Arts, New York.
 
-The book asks what a flower looks like to a pollinator, and what the least a flower needs to be is. Its pages were generated with Processing, p5.js and [basil.js](https://github.com/samtreesandbushes/basiljs): images rebuilt from symbols, text that wanders along paths, and type broken up word by word.
+Non Flowers are "pseudo pollen carrier[s] designed according to the perception of pollinators" ([Interspecies Library](https://interspecieslibrary.com/Non-Flowers-1)). The book's layouts were made with code: images rebuilt from insect glyphs, text that wanders along paths, and type broken up word by word.
 
 <img src="docs/symbol-image-generator.gif" width="100%">
 
-*An image being rebuilt from symbols: each pixel's brightness picks a symbol, from bees and flies to flowers, crosses and circles.*
+*The symbol image generator: an image rebuilt from insect glyphs.*
 
 ## Images made of symbols
 
 <img src="docs/symbols-wing.jpg" width="48%"> <img src="docs/symbols-hand.jpg" width="48%">
 <img src="docs/symbols-flower.jpg" width="48%"> <img src="docs/book-yellow-cover.jpg" width="48%">
 
-Photos are turned into fields of symbols, using a sketch built on Generative Gestaltung's pixel-mapping examples. The flower on the yellow cover was printed this way.
+Photos turned into fields of insect glyphs.
 
 ## Text along paths
 
@@ -28,7 +28,7 @@ Chapter titles and body text were drawn by hand with the mouse, the letters foll
 
 <img src="docs/book-text-spread.jpg" width="80%">
 
-Body text was set in InDesign with basil.js scripts that shift the baseline, skew, resize and re-space each word or letter at random. The scripts are in the [basiljs](https://github.com/samtreesandbushes/basiljs) repository.
+Type experiments with basil.js scripts that shift the baseline, skew, resize and re-space words and letters at random. The scripts are in the [basiljs](https://github.com/samtreesandbushes/basiljs) repository.
 
 ## Licence and credits
 
