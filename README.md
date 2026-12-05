@@ -20,7 +20,7 @@ Photos are turned into fields of symbols, using a sketch built on Generative Ges
 <img src="docs/title-hoverfly.jpg" width="48%"> <img src="docs/title-masks.jpg" width="48%">
 <img src="docs/text-paths-1.jpg" width="48%"> <img src="docs/text-paths-2.jpg" width="48%">
 
-Chapter titles and body text were drawn by hand with the mouse, the letters following the path and growing with its speed. The sketch is in [`text_along_path/`](text_along_path): open it in [Processing](https://processing.org/) and drag to draw; arrow keys change the angle distortion, `s` saves a PNG and `r`/`e` record a PDF.
+Chapter titles and body text were drawn by hand with the mouse, the letters following the path and growing with its speed. This was part of the design: the layout should feel as if a pollinator had made it, like a bee flying across the page and setting the type as it goes. One of the texts actively follows the neural pathways in a bee's brain. The sketch is in [`text_along_path/`](text_along_path): open it in [Processing](https://processing.org/) and drag to draw; arrow keys change the angle distortion, `s` saves a PNG and `r`/`e` record a PDF.
 
 ## Broken-up type
 
